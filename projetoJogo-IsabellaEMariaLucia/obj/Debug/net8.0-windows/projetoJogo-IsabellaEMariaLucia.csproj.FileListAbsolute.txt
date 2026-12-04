@@ -1,0 +1,106 @@
+C:\Meus Arquivos\Etec 2°\DS\DS-2A\DS-2A-IsabellaEMariaLucia\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.exe
+C:\Meus Arquivos\Etec 2°\DS\DS-2A\DS-2A-IsabellaEMariaLucia\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.deps.json
+C:\Meus Arquivos\Etec 2°\DS\DS-2A\DS-2A-IsabellaEMariaLucia\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.runtimeconfig.json
+C:\Meus Arquivos\Etec 2°\DS\DS-2A\DS-2A-IsabellaEMariaLucia\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.dll
+C:\Meus Arquivos\Etec 2°\DS\DS-2A\DS-2A-IsabellaEMariaLucia\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.pdb
+C:\Meus Arquivos\Etec 2°\DS\DS-2A\DS-2A-IsabellaEMariaLucia\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo_IsabellaEMariaLucia.Form1.resources
+C:\Meus Arquivos\Etec 2°\DS\DS-2A\DS-2A-IsabellaEMariaLucia\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo_IsabellaEMariaLucia.Games.resources
+C:\Meus Arquivos\Etec 2°\DS\DS-2A\DS-2A-IsabellaEMariaLucia\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo_BeatrizeVictor.Properties.Resources.resources
+C:\Meus Arquivos\Etec 2°\DS\DS-2A\DS-2A-IsabellaEMariaLucia\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.csproj.GenerateResource.cache
+C:\Meus Arquivos\Etec 2°\DS\DS-2A\DS-2A-IsabellaEMariaLucia\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Meus Arquivos\Etec 2°\DS\DS-2A\DS-2A-IsabellaEMariaLucia\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.AssemblyInfoInputs.cache
+C:\Meus Arquivos\Etec 2°\DS\DS-2A\DS-2A-IsabellaEMariaLucia\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.AssemblyInfo.cs
+C:\Meus Arquivos\Etec 2°\DS\DS-2A\DS-2A-IsabellaEMariaLucia\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.csproj.CoreCompileInputs.cache
+C:\Meus Arquivos\Etec 2°\DS\DS-2A\DS-2A-IsabellaEMariaLucia\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.dll
+C:\Meus Arquivos\Etec 2°\DS\DS-2A\DS-2A-IsabellaEMariaLucia\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\refint\projetoJogo-IsabellaEMariaLucia.dll
+C:\Meus Arquivos\Etec 2°\DS\DS-2A\DS-2A-IsabellaEMariaLucia\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.pdb
+C:\Meus Arquivos\Etec 2°\DS\DS-2A\DS-2A-IsabellaEMariaLucia\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.genruntimeconfig.cache
+C:\Meus Arquivos\Etec 2°\DS\DS-2A\DS-2A-IsabellaEMariaLucia\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\ref\projetoJogo-IsabellaEMariaLucia.dll
+C:\Meus Arquivos\Etec 2°\DS\DS-2A\DS-2A-IsabellaEMariaLucia\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJ.F79ADB52.Up2Date
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia3\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.exe
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia3\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.deps.json
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia3\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.runtimeconfig.json
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia3\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.dll
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia3\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.pdb
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia3\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo_IsabellaEMariaLucia.Form1.resources
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia3\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo_IsabellaEMariaLucia.Games.resources
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia3\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo_IsabellaEMariaLucia.Properties.Resources.resources
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia3\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.csproj.GenerateResource.cache
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia3\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia3\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.AssemblyInfoInputs.cache
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia3\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.AssemblyInfo.cs
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia3\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.csproj.CoreCompileInputs.cache
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia3\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.dll
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia3\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\refint\projetoJogo-IsabellaEMariaLucia.dll
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia3\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.pdb
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia3\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.genruntimeconfig.cache
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia3\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\ref\projetoJogo-IsabellaEMariaLucia.dll
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia3\projetoJogo-BeatrizeVictor\projetoJogo-BeatrizeVictor\obj\Debug\net8.0-windows\projetoJ.F79ADB52.Up2Date
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.exe
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.deps.json
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.runtimeconfig.json
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.dll
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.pdb
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo_IsabellaEMariaLucia.Form1.resources
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo_IsabellaEMariaLucia.Games.resources
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo_IsabellaEMariaLucia.Properties.Resources.resources
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.csproj.GenerateResource.cache
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.AssemblyInfoInputs.cache
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.AssemblyInfo.cs
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.csproj.CoreCompileInputs.cache
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.dll
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\refint\projetoJogo-IsabellaEMariaLucia.dll
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.pdb
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.genruntimeconfig.cache
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\ref\projetoJogo-IsabellaEMariaLucia.dll
+C:\Meus Arquivos\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJ.F79ADB52.Up2Date
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.exe
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.deps.json
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.runtimeconfig.json
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.dll
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.pdb
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo_IsabellaEMariaLucia.Form1.resources
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo_IsabellaEMariaLucia.Games.resources
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo_IsabellaEMariaLucia.Properties.Resources.resources
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.csproj.GenerateResource.cache
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.GeneratedMSBuildEditorConfig.editorconfig
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.AssemblyInfoInputs.cache
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.AssemblyInfo.cs
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.csproj.CoreCompileInputs.cache
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.dll
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\refint\projetoJogo-IsabellaEMariaLucia.dll
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.pdb
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.genruntimeconfig.cache
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\ref\projetoJogo-IsabellaEMariaLucia.dll
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.sourcelink.json
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo_IsabellaEMariaLucia.Ganhou.resources
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo_IsabellaEMariaLucia.Perdeu.resources
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\Interop.WMPLib.dll
+Z:\DSMal\DS-2A\DS-2A\DS-2A-IsabellaEMariaLucia4\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.csproj.ResolveComReference.cache
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.exe
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.deps.json
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.runtimeconfig.json
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.runtimeconfig.dev.json
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.dll
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\bin\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.pdb
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\Interop.WMPLib.dll
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.csproj.ResolveComReference.cache
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo_IsabellaEMariaLucia.Form1.resources
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo_IsabellaEMariaLucia.Games.resources
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo_IsabellaEMariaLucia.Ganhou.resources
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo_IsabellaEMariaLucia.Perdeu.resources
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo_IsabellaEMariaLucia.Properties.Resources.resources
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.csproj.GenerateResource.cache
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.AssemblyInfoInputs.cache
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.AssemblyInfo.cs
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.csproj.CoreCompileInputs.cache
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.sourcelink.json
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.dll
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\refint\projetoJogo-IsabellaEMariaLucia.dll
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.pdb
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo-IsabellaEMariaLucia.genruntimeconfig.cache
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\ref\projetoJogo-IsabellaEMariaLucia.dll
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJ.F79ADB52.Up2Date
+C:\Users\Malu\Documents\DS\DS II\projetoJogo-IsabellaEMariaLucia\projetoJogo-IsabellaEMariaLucia\obj\Debug\net8.0-windows\projetoJogo_IsabellaEMariaLucia.Missão.resources
